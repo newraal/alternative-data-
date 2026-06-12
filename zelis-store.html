@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZELIS — Sandales Marocaines Authentiques</title>
+  <meta name="description" content="ZELIS — صنادل مغربية أصيلة | Sandales Marocaines Authentiques. Artisanat traditionnel du Maroc." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── Reset & Base ─────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --beige:      #F5EFE6;
+      --beige-dark: #EDE3D4;
+      --terra:      #C4713A;
+      --terra-dark: #A55C28;
+      --green:      #2D6A4F;
+      --green-dark: #1B4332;
+      --gold:       #C9A84C;
+      --gold-light: #E8C96B;
+      --cream:      #FBF7F0;
+      --text-dark:  #2C1A0E;
+      --text-mid:   #5C3D2E;
+      --text-light: #8B6347;
+      --shadow-sm:  0 2px 8px rgba(44,26,14,.08);
+      --shadow-md:  0 4px 20px rgba(44,26,14,.12);
+      --shadow-lg:  0 8px 40px rgba(44,26,14,.18);
+      --radius:     14px;
+      --radius-sm:  8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* ─── Decorative top border ─────────────────────────────────────────── */
+    body::before {
+      content: '';
+      display: block;
+      height: 4px;
+      background: linear-gradient(90deg, var(--terra), var(--gold), var(--green), var(--gold), var(--terra));
+    }
+
+    /* ─── HEADER ────────────────────────────────────────────────────────── */
+    header {
+      background: var(--beige);
+      padding: 20px 20px 16px;
+      text-align: center;
+      border-bottom: 1px solid rgba(201,168,76,.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .logo-emblem {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      color: var(--terra);
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .tagline {
+      font-family: 'Amiri', serif;
+      font-size: .82rem;
+      color: var(--text-light);
+      letter-spacing: .04em;
+      line-height: 1.5;
+    }
+
+    /* ─── HERO SLIDER ───────────────────────────────────────────────────── */
+    .hero-slider {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      overflow: hidden;
+      background: var(--beige-dark);
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity .8s ease;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 28px;
+    }
+
+    .slide.active { opacity: 1; }
+
+    /* Slide 1 — Geometric pattern placeholder */
+    .slide-1 {
+      /* Replace src with actual product image as: background: url('product1.jpg') center/cover no-repeat; */
+      background: linear-gradient(160deg, #D4C5A9 0%, #C8B99A 40%, #A89070 100%);
+    }
+
+    .slide-1-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(
+          45deg,
+          transparent 0px, transparent 18px,
+          rgba(45,106,79,.18) 18px, rgba(45,106,79,.18) 20px
+        ),
+        repeating-linear-gradient(
+          -45deg,
+          transparent 0px, transparent 18px,
+          rgba(139,83,44,.15) 20px, rgba(139,83,44,.15) 22px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          transparent 0px, transparent 36px,
+          rgba(196,113,58,.12) 36px, rgba(196,113,58,.12) 38px
+        );
+    }
+
+    /* Slide 2 — Floral boho pattern placeholder */
+    .slide-2 {
+      /* Replace src with actual product image as: background: url('product2.jpg') center/cover no-repeat; */
+      background: linear-gradient(160deg, #EDE8D5 0%, #DDD4B8 40%, #C8BA92 100%);
+    }
+
+    .slide-2-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(45,106,79,.2) 18px, transparent 19px),
+        radial-gradient(circle at 50% 15%, rgba(201,168,76,.2) 14px, transparent 15px),
+        radial-gradient(circle at 75% 40%, rgba(45,106,79,.18) 22px, transparent 23px),
+        radial-gradient(circle at 35% 65%, rgba(201,168,76,.22) 16px, transparent 17px),
+        radial-gradient(circle at 65% 72%, rgba(45,106,79,.2) 20px, transparent 21px),
+        radial-gradient(circle at 15% 80%, rgba(201,168,76,.18) 12px, transparent 13px),
+        radial-gradient(circle at 85% 85%, rgba(45,106,79,.2) 16px, transparent 17px),
+        repeating-linear-gradient(
+          30deg,
+          transparent 0px, transparent 28px,
+          rgba(45,106,79,.06) 28px, rgba(45,106,79,.06) 30px
+        );
+    }
+
+    .slide-caption {
+      position: relative;
+      z-index: 2;
+      background: rgba(251,247,240,.88);
+      backdrop-filter: blur(6px);
+      border-radius: var(--radius);
+      padding: 10px 20px;
+      text-align: center;
+      border: 1px solid rgba(201,168,76,.3);
+    }
+
+    .slide-caption span {
+      font-family: 'Playfair Display', serif;
+      font-size: .95rem;
+      font-weight: 600;
+      color: var(--terra);
+      letter-spacing: .06em;
+    }
+
+    /* Slider controls */
+    .slider-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+      z-index: 10;
+    }
+
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.5);
+      border: 1.5px solid rgba(196,113,58,.4);
+      cursor: pointer;
+      transition: all .3s;
+    }
+    .dot.active {
+      background: var(--terra);
+      border-color: var(--terra);
+      transform: scale(1.2);
+    }
+
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      background: rgba(251,247,240,.85);
+      border: none;
+      border-radius: 50%;
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all .2s;
+      color: var(--terra);
+    }
+    .slider-arrow:hover { background: var(--beige); box-shadow: var(--shadow-md); }
+    .slider-arrow.prev { left: 12px; }
+    .slider-arrow.next { right: 12px; }
+
+    /* ─── SECTION TITLE ─────────────────────────────────────────────────── */
+    .section-title {
+      text-align: center;
+      padding: 28px 20px 4px;
+    }
+
+    .section-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--terra);
+      margin-bottom: 4px;
+    }
+
+    .section-title p {
+      font-family: 'Amiri', serif;
+      font-size: .88rem;
+      color: var(--text-light);
+    }
+
+    .title-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 10px 20px 0;
+    }
+
+    .title-divider::before,
+    .title-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .title-divider::after {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .divider-star {
+      color: var(--gold);
+      font-size: 1rem;
+    }
+
+    /* ─── PRODUCTS GRID ─────────────────────────────────────────────────── */
+    .products-section {
+      padding: 8px 16px 24px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      border: 1px solid rgba(201,168,76,.15);
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .product-card:active { transform: scale(.98); }
+
+    /* Product image placeholder */
+    .product-img {
+      width: 100%;
+      height: 240px;
+      position: relative;
+      overflow: hidden;
+      /* Replace with: background: url('product.jpg') center/cover no-repeat; */
+    }
+
+    /* Card 1 — Geometric */
+    .product-img-1 {
+      background: linear-gradient(145deg, #D4C5A9 0%, #BEA98A 50%, #A89070 100%);
+    }
+
+    .product-img-1-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(
+          45deg,
+          transparent 0, transparent 14px,
+          rgba(45,106,79,.22) 14px, rgba(45,106,79,.22) 16px
+        ),
+        repeating-linear-gradient(
+          -45deg,
+          transparent 0, transparent 14px,
+          rgba(139,83,44,.18) 14px, rgba(139,83,44,.18) 16px
+        );
+    }
+
+    .product-img-strap-1 {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px; height: 22px;
+      background: #7B4A2D;
+      border-radius: 11px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.25);
+    }
+
+    .product-img-strap-1::after {
+      content: '';
+      position: absolute;
+      left: 50%; top: 50%;
+      transform: translate(-50%,-50%);
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2px solid #A8862A;
+    }
+
+    /* Card 2 — Floral */
+    .product-img-2 {
+      background: linear-gradient(145deg, #EDEAD8 0%, #DDD6B8 50%, #CBBF96 100%);
+    }
+
+    .product-img-2-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 25% 35%, rgba(45,106,79,.25) 15px, transparent 16px),
+        radial-gradient(circle at 55% 20%, rgba(201,168,76,.25) 11px, transparent 12px),
+        radial-gradient(circle at 72% 45%, rgba(45,106,79,.22) 18px, transparent 19px),
+        radial-gradient(circle at 38% 68%, rgba(201,168,76,.28) 13px, transparent 14px),
+        radial-gradient(circle at 68% 75%, rgba(45,106,79,.24) 16px, transparent 17px),
+        radial-gradient(circle at 18% 78%, rgba(201,168,76,.2) 10px, transparent 11px),
+        radial-gradient(circle at 88% 82%, rgba(45,106,79,.22) 13px, transparent 14px),
+        radial-gradient(circle at 45% 90%, rgba(201,168,76,.2) 9px, transparent 10px);
+    }
+
+    .product-img-strap-2 {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px; height: 22px;
+      background: #2D6A4F;
+      border-radius: 11px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.2);
+    }
+
+    .product-img-strap-2::after {
+      content: '';
+      position: absolute;
+      left: 50%; top: 50%;
+      transform: translate(-50%,-50%);
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2px solid #A8862A;
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--terra);
+      color: #fff;
+      font-size: .68rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+
+    /* Product info */
+    .product-info {
+      padding: 16px 16px 18px;
+    }
+
+    .product-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+
+    .product-sub {
+      font-size: .78rem;
+      color: var(--text-light);
+      margin-bottom: 12px;
+      font-family: 'Amiri', serif;
+    }
+
+    .product-price-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .product-price {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--terra);
+      font-family: 'Playfair Display', serif;
+    }
+
+    .product-price-sub {
+      font-size: .75rem;
+      color: var(--text-light);
+      background: rgba(196,113,58,.1);
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    /* Size selector */
+    .size-label {
+      font-size: .75rem;
+      font-weight: 600;
+      color: var(--text-mid);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 8px;
+    }
+
+    .size-grid {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .size-btn {
+      width: 42px; height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--beige-dark);
+      background: var(--beige);
+      color: var(--text-mid);
+      font-size: .88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .2s;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .size-btn:hover {
+      border-color: var(--terra);
+      color: var(--terra);
+      background: rgba(196,113,58,.08);
+    }
+
+    .size-btn.selected {
+      background: var(--terra);
+      border-color: var(--terra);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(196,113,58,.35);
+      font-weight: 600;
+    }
+
+    /* WhatsApp button */
+    .wa-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px 20px;
+      background: linear-gradient(135deg, #25D366 0%, #1DA851 100%);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-size: .95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      letter-spacing: .03em;
+      transition: all .25s;
+      box-shadow: 0 4px 14px rgba(37,211,102,.35);
+    }
+
+    .wa-btn:hover {
+      background: linear-gradient(135deg, #1DA851 0%, #158a40 100%);
+      box-shadow: 0 6px 20px rgba(37,211,102,.45);
+      transform: translateY(-1px);
+    }
+
+    .wa-btn:active { transform: translateY(0); }
+
+    .wa-icon {
+      width: 22px; height: 22px;
+      flex-shrink: 0;
+    }
+
+    .size-warning {
+      display: none;
+      font-size: .76rem;
+      color: var(--terra);
+      margin-top: 8px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* ─── FEATURES BAR ──────────────────────────────────────────────────── */
+    .features-bar {
+      background: var(--green);
+      padding: 20px 16px;
+      margin: 8px 0 0;
+    }
+
+    .features-title {
+      text-align: center;
+      font-family: 'Amiri', serif;
+      font-size: .85rem;
+      color: rgba(255,255,255,.7);
+      letter-spacing: .06em;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    .features-grid {
+      display: flex;
+      justify-content: space-around;
+      gap: 8px;
+    }
+
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      text-align: center;
+    }
+
+    .feature-icon {
+      width: 44px; height: 44px;
+      background: rgba(255,255,255,.12);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.25rem;
+      border: 1.5px solid rgba(201,168,76,.4);
+    }
+
+    .feature-text {
+      font-size: .7rem;
+      color: rgba(255,255,255,.9);
+      line-height: 1.4;
+      font-weight: 500;
+    }
+
+    .feature-text strong {
+      display: block;
+      font-size: .78rem;
+      color: var(--gold-light);
+      font-family: 'Amiri', serif;
+    }
+
+    /* ─── MOROCCAN DIVIDER ──────────────────────────────────────────────── */
+    .moroccan-band {
+      background: var(--beige-dark);
+      padding: 14px 20px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .band-pattern {
+      flex: 1;
+      height: 2px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--gold) 0px, var(--gold) 6px,
+        transparent 6px, transparent 10px,
+        var(--terra) 10px, var(--terra) 16px,
+        transparent 16px, transparent 20px
+      );
+      opacity: .5;
+    }
+
+    .band-emblem { font-size: 1.2rem; }
+
+    /* ─── FOOTER ────────────────────────────────────────────────────────── */
+    footer {
+      background: var(--text-dark);
+      color: rgba(255,255,255,.75);
+      padding: 24px 20px 20px;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: .2em;
+      margin-bottom: 6px;
+    }
+
+    .footer-tagline {
+      font-family: 'Amiri', serif;
+      font-size: .8rem;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 14px;
+    }
+
+    .footer-divider {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 14px;
+      opacity: .4;
+    }
+
+    .footer-copy {
+      font-size: .74rem;
+      color: rgba(255,255,255,.4);
+      letter-spacing: .04em;
+    }
+
+    /* ─── Floating WhatsApp hint ────────────────────────────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--text-dark);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 24px;
+      font-size: .82rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transition: all .4s cubic-bezier(.34,1.56,.64,1);
+      z-index: 999;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ─── Scroll fade-in ────────────────────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- HEADER                                                             -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <header>
+    <div class="logo-wrap">
+      <!-- SVG Moroccan star emblem -->
+      <svg class="logo-emblem" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="30" r="28" fill="#F5EFE6" stroke="#C9A84C" stroke-width="1.5"/>
+        <!-- 8-pointed Moroccan star -->
+        <path d="M30 8 L32.5 22 L44 14 L36 26 L50 28 L36 30 L44 42 L32.5 34 L30 48 L27.5 34 L16 42 L24 30 L10 28 L24 26 L16 14 L27.5 22 Z"
+              fill="#C4713A" opacity=".85"/>
+        <circle cx="30" cy="30" r="5" fill="#C9A84C"/>
+        <circle cx="30" cy="30" r="2.5" fill="#2D6A4F"/>
+      </svg>
+      <div class="logo-text">ZELIS</div>
+    </div>
+    <div class="tagline">صنادل مغربية أصيلة &nbsp;|&nbsp; Sandales Marocaines Authentiques</div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- HERO SLIDER                                                        -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <section class="hero-slider" aria-label="Galerie produits">
+
+    <!-- Slide 1 -->
+    <div class="slide slide-1 active" id="slide-0">
+      <div class="slide-1-pattern"></div>
+      <!-- Replace src with actual product image:
+           background: url('product1.jpg') center/cover no-repeat; -->
+      <div class="slide-caption">
+        <span>Sabot Géométrique Berbère</span>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide slide-2" id="slide-1">
+      <div class="slide-2-pattern"></div>
+      <!-- Replace src with actual product image:
+           background: url('product2.jpg') center/cover no-repeat; -->
+      <div class="slide-caption">
+        <span>Sabot Floral Boho</span>
+      </div>
+    </div>
+
+    <!-- Arrows -->
+    <button class="slider-arrow prev" onclick="sliderMove(-1)" aria-label="Précédent">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <button class="slider-arrow next" onclick="sliderMove(1)" aria-label="Suivant">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+
+    <!-- Dots -->
+    <div class="slider-dots">
+      <div class="dot active" onclick="goToSlide(0)"></div>
+      <div class="dot" onclick="goToSlide(1)"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- PRODUCTS SECTION                                                   -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <section>
+    <div class="section-title fade-up">
+      <h2>Nos Créations</h2>
+      <p>مجموعتنا المختارة</p>
+    </div>
+    <div class="title-divider fade-up">
+      <span class="divider-star">✦</span>
+    </div>
+
+    <div class="products-section">
+
+      <!-- ─── Product Card 1 ─────────────────────────────────────────── -->
+      <div class="product-card fade-up">
+        <div class="product-img product-img-1">
+          <!-- Replace with: <img src="product1.jpg" alt="Sabot Géométrique Berbère" style="width:100%;height:100%;object-fit:cover;"> -->
+          <div class="product-img-1-overlay"></div>
+          <div class="product-img-strap-1"></div>
+          <div class="product-badge">Artisanal</div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-name">Sabot Géométrique Berbère</div>
+          <div class="product-sub">نمط هندسي بربري — Cuir suède marron &amp; boucle dorée</div>
+
+          <div class="product-price-row">
+            <div class="product-price">299 DHS</div>
+            <div class="product-price-sub">Livraison incluse</div>
+          </div>
+
+          <div class="size-label">Pointure / المقاس</div>
+          <div class="size-grid" id="sizes-1">
+            <button class="size-btn" data-size="36" onclick="selectSize(this, 1)">36</button>
+            <button class="size-btn" data-size="37" onclick="selectSize(this, 1)">37</button>
+            <button class="size-btn" data-size="38" onclick="selectSize(this, 1)">38</button>
+            <button class="size-btn" data-size="39" onclick="selectSize(this, 1)">39</button>
+            <button class="size-btn" data-size="40" onclick="selectSize(this, 1)">40</button>
+            <button class="size-btn" data-size="41" onclick="selectSize(this, 1)">41</button>
+          </div>
+          <p class="size-warning" id="warn-1">⚠ Veuillez choisir une pointure / اختر مقاسك</p>
+
+          <a class="wa-btn" id="wa-btn-1"
+             href="#"
+             onclick="return handleOrder(event, 1, 'Sabot Géométrique Berbère')"
+             aria-label="Commander via WhatsApp">
+            <svg class="wa-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,.2)"/>
+              <path d="M16 5.5C10.2 5.5 5.5 10.2 5.5 16c0 1.9.5 3.7 1.4 5.2L5.5 26.5l5.5-1.4c1.5.8 3.2 1.3 5 1.3 5.8 0 10.5-4.7 10.5-10.5S21.8 5.5 16 5.5zm6.1 14.7c-.3.8-1.5 1.4-2.1 1.5-.5.1-1.2.1-3.8-1-3.2-1.3-5.3-4.6-5.4-4.8-.2-.2-1.3-1.8-1.3-3.4 0-1.6.8-2.4 1.1-2.7.3-.3.6-.4.8-.4h.6c.2 0 .4.1.6.5.2.5.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.1.2-.3.3-.4.5-.1.2 0 .4.1.6.6 1 1.5 1.8 2.4 2.4.3.2.7.2.9 0 .2-.2.4-.5.7-.8.2-.3.5-.3.7-.2l2.1 1c.3.1.5.2.6.4.1.2.1.8-.2 1.6z" fill="white"/>
+            </svg>
+            Commander via WhatsApp
+          </a>
+        </div>
+      </div>
+
+
+      <!-- ─── Product Card 2 ─────────────────────────────────────────── -->
+      <div class="product-card fade-up">
+        <div class="product-img product-img-2">
+          <!-- Replace with: <img src="product2.jpg" alt="Sabot Floral Boho" style="width:100%;height:100%;object-fit:cover;"> -->
+          <div class="product-img-2-overlay"></div>
+          <div class="product-img-strap-2"></div>
+          <div class="product-badge">Nouveau</div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-name">Sabot Floral Boho</div>
+          <div class="product-sub">نمط زهري بوهيمي — Cuir suède vert &amp; boucle dorée</div>
+
+          <div class="product-price-row">
+            <div class="product-price">299 DHS</div>
+            <div class="product-price-sub">Livraison incluse</div>
+          </div>
+
+          <div class="size-label">Pointure / المقاس</div>
+          <div class="size-grid" id="sizes-2">
+            <button class="size-btn" data-size="36" onclick="selectSize(this, 2)">36</button>
+            <button class="size-btn" data-size="37" onclick="selectSize(this, 2)">37</button>
+            <button class="size-btn" data-size="38" onclick="selectSize(this, 2)">38</button>
+            <button class="size-btn" data-size="39" onclick="selectSize(this, 2)">39</button>
+            <button class="size-btn" data-size="40" onclick="selectSize(this, 2)">40</button>
+            <button class="size-btn" data-size="41" onclick="selectSize(this, 2)">41</button>
+          </div>
+          <p class="size-warning" id="warn-2">⚠ Veuillez choisir une pointure / اختر مقاسك</p>
+
+          <a class="wa-btn" id="wa-btn-2"
+             href="#"
+             onclick="return handleOrder(event, 2, 'Sabot Floral Boho')"
+             aria-label="Commander via WhatsApp">
+            <svg class="wa-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,.2)"/>
+              <path d="M16 5.5C10.2 5.5 5.5 10.2 5.5 16c0 1.9.5 3.7 1.4 5.2L5.5 26.5l5.5-1.4c1.5.8 3.2 1.3 5 1.3 5.8 0 10.5-4.7 10.5-10.5S21.8 5.5 16 5.5zm6.1 14.7c-.3.8-1.5 1.4-2.1 1.5-.5.1-1.2.1-3.8-1-3.2-1.3-5.3-4.6-5.4-4.8-.2-.2-1.3-1.8-1.3-3.4 0-1.6.8-2.4 1.1-2.7.3-.3.6-.4.8-.4h.6c.2 0 .4.1.6.5.2.5.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.1.2-.3.3-.4.5-.1.2 0 .4.1.6.6 1 1.5 1.8 2.4 2.4.3.2.7.2.9 0 .2-.2.4-.5.7-.8.2-.3.5-.3.7-.2l2.1 1c.3.1.5.2.6.4.1.2.1.8-.2 1.6z" fill="white"/>
+            </svg>
+            Commander via WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- MOROCCAN DIVIDER BAND                                              -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="moroccan-band">
+    <div class="band-pattern"></div>
+    <div class="band-emblem">✦</div>
+    <div class="band-pattern"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- FEATURES BAR                                                       -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <div class="features-bar fade-up">
+    <div class="features-title">لماذا تختار زيليس؟ — Pourquoi ZELIS ?</div>
+    <div class="features-grid">
+
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <div class="feature-text">
+          <strong>توصيل للمغرب</strong>
+          Livraison Maroc
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">💵</div>
+        <div class="feature-text">
+          <strong>الدفع عند الاستلام</strong>
+          Paiement à la livraison
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">⭐</div>
+        <div class="feature-text">
+          <strong>جودة أصيلة</strong>
+          Qualité Authentique
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- FOOTER                                                             -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">ZELIS</div>
+    <div class="footer-tagline">صنادل مغربية أصيلة &nbsp;|&nbsp; Sandales Marocaines Authentiques</div>
+    <div class="footer-divider"></div>
+    <div class="footer-copy">ZELIS &copy; 2024 — Artisanat Marocain Authentique</div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <!-- JAVASCRIPT                                                         -->
+  <!-- ═══════════════════════════════════════════════════════════════════ -->
+  <script>
+    /* ── State ─────────────────────────────────────────────────────────── */
+    const selectedSizes = { 1: null, 2: null };
+    const WA_NUMBER = '212XXXXXXXXX'; // ← Replace with actual WhatsApp number (e.g. 212600000000)
+
+    /* ── Size selection ─────────────────────────────────────────────────── */
+    function selectSize(btn, cardId) {
+      const grid = document.getElementById('sizes-' + cardId);
+      grid.querySelectorAll('.size-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      selectedSizes[cardId] = btn.dataset.size;
+
+      // Hide warning if shown
+      document.getElementById('warn-' + cardId).style.display = 'none';
+    }
+
+    /* ── Order handler ─────────────────────────────────────────────────── */
+    function handleOrder(event, cardId, productName) {
+      event.preventDefault();
+
+      if (!selectedSizes[cardId]) {
+        const warn = document.getElementById('warn-' + cardId);
+        warn.style.display = 'block';
+
+        // Shake animation
+        const card = warn.closest('.product-card');
+        const sizeGrid = document.getElementById('sizes-' + cardId);
+        sizeGrid.style.animation = 'none';
+        setTimeout(() => {
+          sizeGrid.style.animation = 'shake .35s ease';
+        }, 10);
+
+        warn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        return false;
+      }
+
+      const size = selectedSizes[cardId];
+      const msg = encodeURIComponent(
+        `Bonjour, je voudrais commander: ${productName} - Pointure: ${size} - 299 DHS`
+      );
+      const url = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+      window.open(url, '_blank');
+      showToast('Redirection vers WhatsApp... ✓');
+      return false;
+    }
+
+    /* ── Toast ──────────────────────────────────────────────────────────── */
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+    }
+
+    /* ── Hero Slider ────────────────────────────────────────────────────── */
+    let currentSlide = 0;
+    const totalSlides = 2;
+    let autoSlideTimer;
+
+    function goToSlide(index) {
+      document.getElementById('slide-' + currentSlide).classList.remove('active');
+      document.querySelectorAll('.dot')[currentSlide].classList.remove('active');
+
+      currentSlide = (index + totalSlides) % totalSlides;
+
+      document.getElementById('slide-' + currentSlide).classList.add('active');
+      document.querySelectorAll('.dot')[currentSlide].classList.add('active');
+    }
+
+    function sliderMove(dir) {
+      goToSlide(currentSlide + dir);
+      resetAutoSlide();
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlideTimer);
+      autoSlideTimer = setInterval(() => goToSlide(currentSlide + 1), 4000);
+    }
+
+    // Touch/swipe support
+    let touchStartX = 0;
+    const slider = document.querySelector('.hero-slider');
+
+    slider.addEventListener('touchstart', e => {
+      touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+
+    slider.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        sliderMove(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+
+    resetAutoSlide();
+
+    /* ── Scroll fade-in ─────────────────────────────────────────────────── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    /* ── CSS keyframes injected via JS (shake) ─────────────────────────── */
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        20% { transform: translateX(-6px); }
+        40% { transform: translateX(6px); }
+        60% { transform: translateX(-4px); }
+        80% { transform: translateX(4px); }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+
+</body>
+</html>
